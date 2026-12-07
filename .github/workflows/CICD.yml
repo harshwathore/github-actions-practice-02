@@ -11,14 +11,14 @@ jobs:
         run: echo "cloning the code"
 
   build:
-    needs: code
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Building the code
         run: echo "Building the code using docker"
 
   test:
-    needs: build
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Testing the code
