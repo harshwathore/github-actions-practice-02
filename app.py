@@ -1,4 +1,5 @@
 ##This is my app.py
+#fixed linting issue
 from flask import Flask, render_template
 app = Flask(__name__)
 
