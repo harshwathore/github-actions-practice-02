@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Say hello to everyone
-        run: echo "Hello
+        run: echo "Hello"
